@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>For You 💗</title>
+  <style>
+    body {
+      background: #ffe6f0;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 100px;
+    }
+    h1 {
+      color: #ff4d88;
+    }
+    button {
+      padding: 15px 25px;
+      font-size: 18px;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+      margin: 10px;
+    }
+    #yes {
+      background-color: #ff4d88;
+      color: white;
+    }
+    #no {
+      background-color: #ffc1d9;
+      position: absolute;
+    }
+    img {
+      width: 180px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Zahra, will you be my Girlfriend? 💖</h1>
+
+  <button id="yes" onclick="alert('YEAYYYY 💕 Aku sayang kamu!')">Yes</button>
+  <button id="no" onmouseover="pindah()">Yang bener ah zass?</button>
+
+  <br>
+  <img src="https://i.imgur.com/1Xq9BiK.png" alt="cute cat">
+
+  <script>
+    function pindah() {
+      let x = Math.random() * (window.innerWidth - 100);
+      let y = Math.random() * (window.innerHeight - 100);
+      let btn = document.getElementById("no");
+      btn.style.left = x + "px";
+      btn.style.top = y + "px";
+    }
+  </script>
+
+</body>
+</html>
